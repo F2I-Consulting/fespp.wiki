@@ -1,3 +1,3 @@
 in writing...
 
-[[/images/fleches.PNG]]
+![Alt attribute text Here](images/fleche.PNG)

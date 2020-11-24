@@ -56,4 +56,6 @@ the pvsm file looks like this:
 with:
 * in tag files, list files loaded in panel selection
 * in tag uuids, list uuid checked in panel selection
+
+
 # Loadstate

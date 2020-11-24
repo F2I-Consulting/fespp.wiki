@@ -1,2 +1,3 @@
 in writing...
-![test insertion image](images/fleches.PNG)
+
+[[/images/fleches.PNG]]

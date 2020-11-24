@@ -8,7 +8,7 @@
 
 ## Dequence diagram
 
-![](images/save_state_sequence_diagram.png)
+![sequence diagram](images/save_state_sequence_diagram.png)
 
 ### Default ParaView
 By default created a pvsm xml file with the following tags:
@@ -31,7 +31,7 @@ The ProxyCollection name="sources" name is the pipeline name.
 ### With Fespp
 The PQSelectionPanel intercepts the stateSaved signal and performs the following tasks:
 
-![](images/save_state_algorithm_diagram.png)
+![algorithm diagram](images/save_state_algorithm_diagram.png)
 
 ### Result
 the pvsm file looks like this:
@@ -58,4 +58,4 @@ with:
 * in tag uuids, list uuid checked in panel selection
 
 
-# Loadstate
+# Load state

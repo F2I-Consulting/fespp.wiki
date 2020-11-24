@@ -6,12 +6,12 @@
 
 # Save state
 
-## Dequence diagram
+## Sequence diagram
 
 ![sequence diagram](images/save_state_sequence_diagram.png)
 
 ### Default ParaView
-By default created a pvsm xml file with the following tags:
+By default ParaView created a pvsm xml file with the following tags:
 ```html
 <ParaView>
   <ServerManagerState version="5.8.0">

@@ -3,7 +3,7 @@ Loading a file is done in 2 ways:
 * [load file]  (file > open)
 * [Epc button]  (toolbar: Epc button)
 
-[load file]: <https://github.com/F2I-Consulting/fespp/wiki/load-file###load-file>
+[load file]: <https://github.com/F2I-Consulting/fespp/wiki/load-file#load-file>
 [Epc button]: <https://github.com/F2I-Consulting/fespp/wiki/load-file#Epc-button>
 
 # load file

@@ -21,5 +21,5 @@ This documentation is divided into the following points:
 [EpcReader]: <https://github.com/F2I-Consulting/fespp/wiki/EpcReader>
 [VtkEpcDocumentSet]: <https://github.com/F2I-Consulting/fespp/wiki/VtkEpcDocumentSet>
 [VtkEpcDocument]: <https://github.com/F2I-Consulting/fespp/wiki/VtkEpcDocument>
-[Vtk Representation]: <https://github.com/F2I-Consulting/fespp/wiki/Vtk-Representation>
+[Vtk Representation]: <https://github.com/F2I-Consulting/fespp/wiki/resqml-Representation>
 

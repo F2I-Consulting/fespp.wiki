@@ -51,10 +51,11 @@ TriangulatedSetRepresentation | VtkProperty | vtkDataArray | [VtkProperty]
 UnstructuredGridRepresentation | VtkProperty | vtkDataArray | [VtkProperty]
 Wellbore | VtkWellboreChannel | vtkPolyData* | [VtkWellboreChannel]
 
-[VtkIjkGridRepresentation]: <https://github.com/F2I-Consulting/fespp/wiki/Vtk-Representation#VtkIjkGridRepresentation>
-[VtkUnstructuredGridRepresentation]: <https://github.com/F2I-Consulting/fespp/wiki/Vtk-Representation#VtkUnstructuredGridRepresentation>
-[VtkProperty]: <https://github.com/F2I-Consulting/fespp/wiki/Vtk-Representation#VtkProperty>
-[VtkWellboreChannel]: <https://github.com/F2I-Consulting/fespp/wiki/Vtk-Representation#VtkWellboreChannel>
+[VtkIjkGridRepresentation]: <https://github.com/F2I-Consulting/fespp/wiki/resqml-Representation#VtkIjkGridRepresentation>
+[VtkUnstructuredGridRepresentation]: <https://github.com/F2I-Consulting/fespp/wiki/resqml-Representation#VtkUnstructuredGridRepresentation>
+[VtkProperty]: <https://github.com/F2I-Consulting/fespp/wiki/resqml-Representation#VtkProperty>
+[VtkWellboreChannel]: <https://github.com/F2I-Consulting/fespp/wiki/resqml-Representation#VtkWellboreChannel>
+
 ---
 
 # details

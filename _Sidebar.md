@@ -8,7 +8,7 @@
 		* [EpcReader]
 		* [VtkEpcDocumentSet]
 		* [VtkEpcDocument]
-		* [Vtk Representation]
+		* [resqml Representation]
 * [User Guide]
 
 [Home]: <https://github.com/F2I-Consulting/fespp/wiki>

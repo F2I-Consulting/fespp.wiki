@@ -8,12 +8,29 @@
 ![sequence diagram](images/managePlugins.png)
 * Click on "Load New ..." button and select Fespp.dll which is located in the "bin\paraview-5.8\plugins" directory of ParaView install. Is is also advised to check the box "Auto Load" in order not to have to manually load the plugin at each ParaView startup.
 ![sequence diagram](images/pluginManager.png)
-* Click on "Close" button and you should now see a blue EPC icon with the other Paraview icons in its toolbar
-![sequence diagram](images/epcBlueIcon.png)
+* Click on "Close" button 
 
 # Import a an EPC file
-* Just click on the "EPC" blue icon which appears in the ParaView toolbar to open a RESQML (epc) document
+* Just click on the menu "File" > "Open..." or directly click on "Open" icon of toolbar
+
+![sequence diagram](images/epcOpenFile.png)
 * A file dialog opens where you can select the EPC file
-![sequence diagram](images/epcFileDialog.png)
-* Click on OK button. The file should now load into the "Selection widget" panel where you can check which dataobjects you cant to visualize.
-![sequence diagram](images/epcFileLoaded.png)
+* Click on OK button. The file should now load into the "Propertie" panel where you can check which dataobjects you can to visualize.
+![sequence diagram](images/treeview.png)
+
+# create a ETP source
+* Just click on the menu "Sources" > "Alphabetical" > "ETP1.2 Store".
+
+![sequence diagram](images/createETPsource.png)
+* A New Pipeline has been added.
+  
+![sequence diagram](images/newPipeline.png)
+* in the properties of the pipeline, set the connection data to the ETP server and click on "Connect" button.
+
+![sequence diagram](images/etp_connection.png)
+* choose your dataspace.
+
+![sequence diagram](images/dataspaces.png)
+* Treeview appears after it is loaded 
+
+![sequence diagram](images/treeview.png)

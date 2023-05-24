@@ -6,7 +6,7 @@
 * Run Paraview
 * Click on Tools menu, then "Manage plugins..."
 ![sequence diagram](images/managePlugins.png)
-* Click on "Load New ..." button and select Fespp.dll which is located in the "bin\paraview-5.8\plugins" directory of ParaView install. Is is also advised to check the box "Auto Load" in order not to have to manually load the plugin at each ParaView startup.
+* Click on "Load New ..." button and select Fespp.dll which is located in the "bin\paraview-5.*\plugins" directory of ParaView install. Is is also advised to check the box "Auto Load" in order not to have to manually load the plugin at each ParaView startup.
 ![sequence diagram](images/pluginManager.png)
 * Click on "Close" button 
 
@@ -15,10 +15,10 @@
 
 ![sequence diagram](images/epcOpenFile.png)
 * A file dialog opens where you can select the EPC file
-* Click on OK button. The file should now load into the "Propertie" panel where you can check which dataobjects you can to visualize.
+* Click on OK button. The file should now load into the "Properties" panel where you can check which dataobjects you want to visualize.
 ![sequence diagram](images/treeview.png)
 
-# create a ETP source
+# Create a ETP source (only if FESPP has been build with ETP support)
 * Just click on the menu "Sources" > "Alphabetical" > "ETP1.2 Store".
 
 ![sequence diagram](images/createETPsource.png)

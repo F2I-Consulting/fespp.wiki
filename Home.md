@@ -13,8 +13,13 @@ Particularly, FESPP allows you to visualize:
   * Subrepresentations by faces or cells 
 * polyline sets (fault) and their properties nodes
 * triangulated surfaces (horizon and fault) and their properties
-* wellbore trajectories 
-  * marker 
-  * channel/well log
+* wellbore 
+  * trajectories 
+  * markers 
+  * channels/well log
+  * completions (only perforations)
+* collections
+  * wellbores
+  * properties
 
 Partial properties can also be imported (for example properties in an EPC which reference an IJK grid of another EPC).

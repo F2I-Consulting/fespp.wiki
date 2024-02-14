@@ -24,6 +24,18 @@ when the reader or source provides input to the repository
 
 * the treeview (<a href="https://vtk.org/doc/nightly/html/classvtkDataAssembly.html" target="_blank">vtkDataAssembly</a>) is created from the repository with the _buildDataAssemblyFromDataObjectRepo_ method
 
+In the XML hierarchy of the vtkDataAssembly, attributes have been added, which you will find below.
+| **Attribute** | **Applied to**          | **Description**                                                                                                                                                                                                                     |
+|--------------|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|              | On each block            | Identifier of the block corresponding to "_"+ UUID of the Resqml object.                                                                                                                                                           |
+| id           | On each block            | Unique ID of the node in the hierarchy.                                                                                                                                                                                             |
+| label        | On each block            | The label displayed in the hierarchy.                                                                                                                                                                                               |
+| type         | On each block            | Represents the data type using the following enumerator: Unknown 0, Collection 1, Representation 2, SubRepresentation 3, Properties 4, Wellbore 5, WellboreTrajectory 6, WellboreFrame 7, WellboreChannel 8, WellboreMarkerFrame 9, WellboreMarker 10, WellboreCompletion 11, TimeSeries 12, Perforation 13. |
+| connection   | Block of type perforation | Corresponds to the Resqml connectionId.                                                                                                                                                                                             |
+| skin         | Block of type perforation | Corresponds to the skin value of the perforation.                                                                                                                                                                                  |
+| diameter     | Block of type perforation | Corresponds to the diameter value of the perforation.                                                                                                                                                                              |
+
+
 > API get the assembly
 ```c++
   vtkDataAssembly *GetAssembly();

@@ -12,3 +12,6 @@ OR
 
 * A file dialog open where you can select the resulting EPC file.
 * Click on OK button. The file should now be saved
+
+## Important:
+The exporter save only vtkUnstructuredGrid loaded

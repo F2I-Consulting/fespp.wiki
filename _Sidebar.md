@@ -8,6 +8,10 @@
     * [Interface][etp-Interface]
   * [mapper]
 * [User Guide]
+  * [install guide]
+  * [import an EPC file]
+  * [export an EPC file]
+  * [create an ETP source]
 
 [Home]: <https://github.com/F2I-Consulting/fespp/wiki>
 
@@ -24,3 +28,7 @@
 [mapper]: <https://github.com/F2I-Consulting/fespp/wiki/mapper>
 
 [User Guide]: <https://github.com/F2I-Consulting/fespp/wiki/User-Guide>
+[install guide]: <https://github.com/F2I-Consulting/fespp/wiki/install-guide>
+[import an EPC file]: <https://github.com/F2I-Consulting/fespp/wiki/import-an-EPC-file>
+[export an EPC file]: <https://github.com/F2I-Consulting/fespp/wiki/export-an-EPC-file>
+[create an ETP source]: <https://github.com/F2I-Consulting/fespp/wiki/create-an-ETP-source>

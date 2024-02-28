@@ -14,8 +14,8 @@ This documentation is divided into the following points:
 * [mapper]
 	
 [epc reader]: <https://github.com/F2I-Consulting/fespp/wiki/epc-reader>
-[epc-GUI Parameters]: <https://github.com/F2I-Consulting/fespp/wiki/epc-writer-GUI-Parameters>
-[epc-Interface]: <https://github.com/F2I-Consulting/fespp/wiki/epc-writer-Interface>
+[epc-GUI Parameters]: <https://github.com/F2I-Consulting/fespp/wiki/epc-reader-GUI-Parameters>
+[epc-Interface]: <https://github.com/F2I-Consulting/fespp/wiki/epc-reader-Interface>
 
 [epc writer]: <https://github.com/F2I-Consulting/fespp/wiki/epc-writer>
 [epc-writer-GUI Parameters]: <https://github.com/F2I-Consulting/fespp/wiki/epc-writer-GUI-Parameters>
